@@ -1,6 +1,6 @@
 # egui_taffy: Egui Taffy Ui
 
-[![egui_version](https://img.shields.io/badge/egui-0.37-blue)](https://github.com/emilk/egui)
+[![egui_version](https://img.shields.io/badge/egui-0.38-blue)](https://github.com/emilk/egui)
 [![taffy_version](https://img.shields.io/badge/taffy-0.15-blue)](https://github.com/DioxusLabs/taffy)
 [![Latest version](https://img.shields.io/crates/v/egui_taffy.svg)](https://crates.io/crates/egui_taffy)
 [![Documentation](https://docs.rs/egui_taffy/badge.svg)](https://docs.rs/egui_taffy)
@@ -16,6 +16,7 @@ This library is in active development and some breaking changes are expected, bu
 
 | egui_taffy | egui | taffy | MSRV           |
 |------------|------| ---   |----------------|
+| 0.17       | 0.38 | 0.15  | 1.95           |
 | 0.16       | 0.37 | 0.15  | 1.95           |
 | 0.15       | 0.37 | 0.9.2 | 1.95           |
 | 0.14       | 0.36 | 0.9.2 | 1.95           |

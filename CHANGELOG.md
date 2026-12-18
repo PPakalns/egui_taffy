@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.0
+
+* Upgraded to egui 0.38
+
 ## 0.16.0
 
 * Upgraded to taffy 0.15
